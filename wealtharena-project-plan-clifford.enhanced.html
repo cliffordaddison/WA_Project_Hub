@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WealthArena — Clifford (Frontend & Game UI)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="plan-style.css">
+</head>
+<body>
+  <div class="hero-section">
+    <div class="container text-center">
+      <h1 class="display-4"><i class="fas fa-desktop me-2"></i> Clifford — Frontend & Game UI</h1>
+      <p class="lead">Lead Frontend Engineer — responsible for UX, dashboards, PWA and game interfaces. Team on-site Tue–Fri.</p>
+    </div>
+  </div>
+
+  <div class="container mt-4">
+    <div class="plan-card">
+      <div class="card-header"><i class="fas fa-layer-group"></i>Role Summary</div>
+      <div class="card-body">
+        <p>Build production-grade frontend, visualizations (D3/Plotly), PWA experience, and game UI. Ensure responsive design, accessibility and smooth integration with ML APIs.</p>
+        <div class="row">
+          <div class="col-md-6">
+            <h5>Primary Responsibilities</h5>
+            <ul>
+              <li>Next.js + TypeScript app scaffolding</li>
+              <li>Visualization components (charts, heatmaps, timelines)</li>
+              <li>PWA & offline behavior (IndexedDB, localforage)</li>
+              <li>Game UI: replay, fast-forward controls, leaderboards</li>
+              <li>Client-side caching and optimistic updates</li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <h5>Key Integrations</h5>
+            <ul>
+              <li>ML API endpoints (Amruth / Harsha)</li>
+              <li>Backend data APIs & WebSockets (Shivam)</li>
+              <li>Design system and assets (Kanika)</li>
+              <li>QA automation hooks (Neha)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title mt-5">11-Week Plan (Frontend)</h2>
+    <div class="row">
+      <!-- Weeks 1-6 condensed for readability -->
+      <div class="col-lg-6">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-rocket"></i>Weeks 1–2: Foundation & Component Library</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Initialize Next.js + TypeScript monorepo, CI, Storybook</li>
+              <li>Wed: Layout system (Header, Sidebar, Grid)</li>
+              <li>Thu: Theming, dark/light mode, shared tokens with Kanika</li>
+              <li>Fri: Charting base components (chart wrapper, tooltips)</li>
+              <li>Deliverables: Storybook, basic layout, theme tokens</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="plan-card mt-3">
+          <div class="card-header"><i class="fas fa-tachometer-alt"></i>Weeks 3–4: Dashboard & Visualizations</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Portfolio dashboard scaffolding and widgets</li>
+              <li>Wed: Integrate P&L chart, holdings table, exposures</li>
+              <li>Thu: Implement replay timeline for game mode</li>
+              <li>Fri: WebSocket integration placeholders for live data</li>
+              <li>Deliverables: Dashboard pages, chart components, replay view</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="plan-card mt-3">
+          <div class="card-header"><i class="fas fa-gamepad"></i>Weeks 5–6: Game UI & PWA</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Game lobby, episode selector, match flow UI</li>
+              <li>Wed: Fast-forward controls, step-through UI, annotations</li>
+              <li>Thu: PWA shell, service worker caching strategies</li>
+              <li>Fri: Offline replay with cached historical slices</li>
+              <li>Deliverables: Game UI, PWA manifest, offline replay</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-link"></i>Weeks 7–8: ML Integration & Explainability UI</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Integrate ML prediction endpoints (Amruth/Harsha)</li>
+              <li>Wed: Show per-trade rationales, feature attributions</li>
+              <li>Thu: Implement decision trace timeline & model metadata view</li>
+              <li>Fri: UX polish and performance profiling</li>
+              <li>Deliverables: Explainability panels, model metadata UI</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="plan-card mt-3">
+          <div class="card-header"><i class="fas fa-shield-alt"></i>Weeks 9–11: Polishing, Testing & Launch</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Accessibility audit, keyboard navigation, screenreader</li>
+              <li>Wed: Integration tests with backend endpoints (Neha)</li>
+              <li>Thu: Performance optimizations (bundle splitting, caching)</li>
+              <li>Fri: Release candidate and PWA store packaging</li>
+              <li>Deliverables: RC build, test reports, deployment steps</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-4">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-tasks"></i>Progress Tracking</div>
+          <div class="card-body">
+            <table class="table">
+              <thead>
+                <tr><th>Week</th><th>Focus</th><th>Deliverable</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>W1</td><td>Scaffold & Storybook</td><td>Monorepo + stories</td><td><span class="badge bg-secondary">Pending</span></td></tr>
+                <tr><td>W4</td><td>Dashboard</td><td>P&L chart + tables</td><td><span class="badge bg-secondary">Pending</span></td></tr>
+                <tr><td>W8</td><td>ML Integration</td><td>Explainability panels</td><td><span class="badge bg-secondary">Pending</span></td></tr>
+                <tr><td>W11</td><td>Launch</td><td>PWA RC</td><td><span class="badge bg-primary">Planned</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <p class="text-muted small mt-3">Notes: Team works on-site Tue–Fri. All scheduled weekday tasks follow that availability.</p>
+      </div>
+    </div>
+
+    <div class="col-12 mt-4">
+      <div class="plan-card">
+        <div class="card-header"><i class="fas fa-map"></i>Feature Coverage & Assigned Tasks</div>
+        <div class="card-body">
+          <p class="mb-2"><strong>Owner:</strong> Clifford (Frontend / Game UI)</p>
+          <p class="mb-2"><strong>Assigned feature areas:</strong> A (ingestion display), F (replay engine UI), G (news & NLP displays), I (game & education UI), J (profiles & portfolios), K (analytics & visualizations), N (integrations surface), H (explainability panels)</p>
+          <ul>
+            <li>Implement visual surfaces for Market Data & Ingestion (A): time-series charts, tick playback, tick aggregation selectors and quality indicators.</li>
+            <li>Build the Replay / Gantt / Fast-forward UI (F, I): episode selector, playback controls, annotated timeline and coach annotations.</li>
+            <li>Explainability & Attribution UI (H): per-trade rationale panels, feature heatmaps, and decision timeline visualizations wired to ML metadata.</li>
+            <li>Signal & News Displays (G): news ticker, sentiment overlays, entity highlights mapped to price charts.</li>
+            <li>Portfolio Builder & Personalization (J): guided wizards, risk profile forms, templating and exportable reports UI (PDF/CSV hooks).</li>
+            <li>Analytics Visualizations (K): equity curves, correlation matrices, option payoff charts and interactive filters for scenario & stress tests.</li>
+            <li>Integration Responsibilities (N): implement WebSocket client, offline IndexedDB replay, and frontend feature flags to support experiment gating.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 mt-3">
+      <div class="plan-card">
+        <div class="card-header"><i class="fas fa-list"></i>Mapped Subtasks (feature_mapping.csv)</div>
+        <div class="card-body">
+          <ul>
+            <li>W1: UI displays for ticks/charts — build chart components & freshness indicators.</li>
+            <li>W2: Frontend websocket & offline replay — IndexedDB + WebSocket client integration.</li>
+            <li>W2: Vectorized backtester & replay engine (frontend hooks) — support fast-forward replay.</li>
+            <li>W2: User profiles & risk forms (UI) — risk preference forms and templates.</li>
+            <li>W3: Replay UI & controls — episode selector and playback UI.</li>
+            <li>W3: Analytics visuals — equity curves, correlation views and export hooks.</li>
+            <li>W4: News overlays in charts — sentiment ribbons and event markers.</li>
+            <li>W5: Game UX — episode flow, leaderboards, coaching overlays (with Kanika).</li>
+            <li>W6: Explainability UI panels — per-trade rationale panels and feature heatmaps.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 mt-3">
+      <div class="plan-card">
+        <div class="card-header"><i class="fas fa-calendar-week"></i>Week-by-week Detailed Checklist (Tue–Fri)</div>
+        <div class="card-body">
+          <ol>
+            <li><strong>W1</strong> — Foundation
+              <ul>
+                <li>Tue: Scaffold chart components (Chart wrapper, config, shared token usage).</li>
+                <li>Wed: Implement time-series chart and tick playback frame (sample data).</li>
+                <li>Thu: Add data freshness indicator and quality flag UI (connect to mock endpoint).</li>
+                <li>Fri: Storybook stories for chart components + visual review with Kanika.</li>
+              </ul>
+            </li>
+
+            <li><strong>W2</strong> — Data plumbing & replay hooks
+              <ul>
+                <li>Tue: Integrate WebSocket client skeleton and IndexedDB helper (localforage).</li>
+                <li>Wed: Wire frontend to mock ingestion endpoints and store snapshots for offline replay.</li>
+                <li>Thu: Add frontend hooks to call backend backtester/replay endpoints (fast-forward placeholder).</li>
+                <li>Fri: Build risk-profile form UI mock and template to hand off to Harsha for API wiring.</li>
+              </ul>
+            </li>
+
+            <li><strong>W3</strong> — Replay & analytics
+              <ul>
+                <li>Tue: Implement episode selector UI and timeline scrubber controls.</li>
+                <li>Wed: Add playback controls (play/pause/step/fast-forward) and annotations layer.</li>
+                <li>Thu: Implement basic analytics visuals: equity curve card and holdings table.</li>
+                <li>Fri: Usability review and integration test with mock ML outputs (Amruth).</li>
+              </ul>
+            </li>
+
+            <li><strong>W4</strong> — Signals & overlays
+              <ul>
+                <li>Tue: Design and implement news/event marker overlays for charts (Kanika spec).</li>
+                <li>Wed: Implement sentiment ribbon visuals and hover details linking to articles.</li>
+                <li>Thu: Connect overlays to chart annotation API (mocked) and test with sample events.</li>
+                <li>Fri: Accessibility review for overlays (contrast, keyboard focus).</li>
+              </ul>
+            </li>
+
+            <li><strong>W5</strong> — Game UI
+              <ul>
+                <li>Tue: Build game lobby and episode selection flow UI.</li>
+                <li>Wed: Implement leaderboard UI and achievement badges visuals.</li>
+                <li>Thu: Add coaching overlay skeleton to surface ML suggestions from Amruth.</li>
+                <li>Fri: Run a local playtest session and collect issues for Neha to test.</li>
+              </ul>
+            </li>
+
+            <li><strong>W6</strong> — Explainability panels
+              <ul>
+                <li>Tue: Create per-trade rationale panel layout and data contract spec with Amruth.</li>
+                <li>Wed: Implement feature-importance heatmap component and attribution table.</li>
+                <li>Thu: Wire rationale panel to model metadata endpoints (mock) and show sample logs.</li>
+                <li>Fri: Demo explainability UI to stakeholders and capture feedback.</li>
+              </ul>
+            </li>
+
+            <li><strong>W7–W8</strong> — Integration & polish
+              <ul>
+                <li>Iterate on performance (virtualize large lists), close integration gaps with Shivam/Harsha for real endpoints, and ensure Storybook is up-to-date.</li>
+              </ul>
+            </li>
+
+            <li><strong>W9–W11</strong> — Testing & release
+              <ul>
+                <li>Finish E2E flows, PWA readiness, accessibility fixes, and support Neha on automation tests. Prepare RC build for staging.</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

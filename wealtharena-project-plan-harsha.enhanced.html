@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WealthArena — Harsha (Full-stack / Integration)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="plan-style.css">
+</head>
+<body>
+  <div class="hero-section">
+    <div class="container text-center">
+      <h1 class="display-4"><i class="fas fa-code"></i> Harsha — Full-stack / Integration</h1>
+      <p class="lead">Integration lead — API design, auth, CI/CD, and deployment. On-site Tue–Fri.</p>
+    </div>
+  </div>
+
+  <div class="container mt-4">
+    <div class="plan-card">
+      <div class="card-header"><i class="fas fa-sitemap"></i>Role Summary</div>
+      <div class="card-body">
+        <p>Design and implement backend services (FastAPI), authentication, and CI/CD pipelines. Lead integration between ML services, DB and frontend components to ensure smooth delivery.</p>
+        <h5>Primary Responsibilities</h5>
+        <ul>
+          <li>FastAPI service design and documentation</li>
+          <li>Auth (OAuth/OIDC) and role-based access</li>
+          <li>CI/CD (GitHub Actions) and deployment orchestration</li>
+          <li>Integration tests and staging deployments</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 class="section-title mt-4">11-Week Plan (Integration)</h2>
+    <div class="row">
+      <div class="col-lg-6">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-key"></i>Weeks 1–2: Auth & API Contracts</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Define API contracts for ML and frontend</li>
+              <li>Wed: Implement Auth scaffolding (Keycloak/Auth0 prototype)</li>
+              <li>Thu: Setup OpenAPI and Swagger workflows</li>
+              <li>Fri: API contract review with team</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="plan-card mt-3">
+          <div class="card-header"><i class="fas fa-code-branch"></i>Weeks 3–5: Endpoints & Staging</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Implement core endpoints (portfolio, orders, playback)</li>
+              <li>Wed: Create staging environment and deploy CI flows</li>
+              <li>Thu: Add WebSocket channels for live updates</li>
+              <li>Fri: Run integration tests with Shivam & Clifford</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-server"></i>Weeks 6–8: Observability & Security</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Instrument services with Prometheus and tracing</li>
+              <li>Wed: Implement secrets management and RBAC rules</li>
+              <li>Thu: Performance tuning and API rate-limits</li>
+              <li>Fri: Security scans and remediation</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="plan-card mt-3">
+          <div class="card-header"><i class="fas fa-rocket"></i>Weeks 9–11: Release & Maintenance</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Finalize CI/CD and release pipelines</li>
+              <li>Wed: Run full integration smoke tests</li>
+              <li>Thu: Production readiness and rollback plans</li>
+              <li>Fri: Handover documentation and runbooks</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-4">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-handshake"></i>Collaboration & Deliverables</div>
+          <div class="card-body">
+            <ul>
+              <li>Weekly integration meetings (Tue) to sync APIs and contracts</li>
+              <li>OpenAPI specs in repo and working staging deployments</li>
+              <li>CI runbook and rollback procedures</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-4">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-map"></i>Feature Coverage & Assigned Tasks</div>
+          <div class="card-body">
+            <p class="mb-2"><strong>Owner:</strong> Harsha (Integration / Full-stack)</p>
+            <p class="mb-2"><strong>Assigned feature areas:</strong> N (connectors), A (data ingestion coordination), D (simulation & sandbox connectors), M (ops & deployment), K (dashboards & reporting), J (API & profile endpoints)</p>
+            <ul>
+              <li>Integration & Connectors (N): implement broker connectors, data source adapters, and standardized webhook flows for partners.</li>
+              <li>API & Auth (J/N): author portfolio, user profile, and strategy lab endpoints; implement OAuth/OIDC and role-based access.</li>
+              <li>Simulation & Sandbox (D): deploy and orchestrate sandbox paper-trading connectors and ensure replay engine compatibility with live connectors.</li>
+              <li>Ops & Deployment (M): CI/CD, staging deployments, secrets management, and runbook handoffs with Shivam.</li>
+              <li>Dashboard & Reporting (K): support export of compliance-ready reports and setup P&L feeds for the frontend.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-3">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-list"></i>Mapped Subtasks (feature_mapping.csv)</div>
+          <div class="card-body">
+            <ul>
+              <li>W2: Market-feed connectors (Yahoo/Alpha/CCXT) — connector adapters + testnets.</li>
+              <li>W2: Broker & data connectors implementation (with Shivam) — adapters and webhook flows.</li>
+              <li>W2: User profiles & risk forms API — implement persistence endpoints.</li>
+              <li>W4: Paper-trading sandbox connectors — sandbox Alpaca/IB/CCXT integration.</li>
+              <li>W4: Order models & transaction cost simulation (with Shivam) — orderbook/slippage models.</li>
+              <li>W5: Prometheus/Grafana observability — metrics and dashboards instrumentation.</li>
+              <li>W9: Prepare compliance bundle for legal — audit logs, snapshots, runbooks.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-3">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-calendar-week"></i>Week-by-week Detailed Checklist (Tue–Fri)</div>
+          <div class="card-body">
+            <ol>
+              <li><strong>W2</strong> — Connectors & APIs
+                <ul>
+                  <li>Tue: Implement market-feed connector skeleton and test connection to Yahoo/Alpha.</li>
+                  <li>Wed: Implement CCXT testnet connector for crypto feeds.</li>
+                  <li>Thu: Implement user profile API endpoints for risk forms.</li>
+                  <li>Fri: Run integration checks with Shivam's ingestion pipeline.</li>
+                </ul>
+              </li>
+
+              <li><strong>W4</strong> — Sandbox & simulation
+                <ul>
+                  <li>Tue: Deploy paper-trading sandbox connectors (Alpaca/IB testnets).</li>
+                  <li>Wed: Implement order routing stubs and simulate fills.</li>
+                  <li>Thu: Integrate with backtester and verify replay compatibility.</li>
+                  <li>Fri: Document sandbox usage and test cases for QA.</li>
+                </ul>
+              </li>
+
+              <li><strong>W5</strong> — Observability & secrets
+                <ul>
+                  <li>Tue: Add Prometheus instrumentation to services and create Grafana dashboards.</li>
+                  <li>Wed: Implement secrets management and Vault integration.</li>
+                  <li>Thu: Set up staging deploy pipeline and smoke tests.</li>
+                  <li>Fri: Run security scans and fix findings.</li>
+                </ul>
+              </li>
+
+              <li><strong>W9</strong> — Compliance bundle
+                <ul>
+                  <li>Tue: Assemble audit logs, data snapshot references, model artifact lists.</li>
+                  <li>Wed: Draft runbooks and incident response playbook.</li>
+                  <li>Thu: Package compliance bundle and prepare legal cover notes.</li>
+                  <li>Fri: Submit to external Legal for review.</li>
+                </ul>
+              </li>
+
+              <li><strong>W6, W7–W11</strong> — Handoffs & hardening
+                <ul>
+                  <li>Support DB and ML handoffs, finalize CI/CD, and run final integration tests leading to release.</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-3">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-balance-scale"></i> Compliance & Legal Sign-off</div>
+          <div class="card-body">
+            <p class="mb-2"><strong>Owner:</strong> Harsha (Integration / Ops) — External Legal review required before enabling live trading.</p>
+            <ul>
+              <li><strong>Action:</strong> Prepare compliance bundle (audit logs, data snapshots, runbooks) and request legal review.</li>
+              <li><strong>Timing:</strong> Target sign-off window in Weeks 9–11 (pre-live gating).</li>
+              <li><strong>Plan:</strong> See the mapped subtasks and Week-by-week checklist for the compliance bundle.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

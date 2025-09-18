@@ -1,0 +1,33 @@
+Feature,Subtask,Owner,Week,Notes
+A,Timeseries ingestion schema and demo,Shivam,W1,TimescaleDB canonical schema + demo
+A,Market-feed connectors (Yahoo/Alpha/CCXT),Harsha,W2,Connector adapters + testnets
+A,UI displays for ticks/charts,Clifford,W1,Chart components and freshness indicators
+B,Technical indicators (MA,RSI,MACD),Amruth,W1,Feature implementations
+B,Volatility estimators (realized,GARCH,EWMA),Amruth,W2,Feature engineering
+B,Feature pipelines & snapshots,Shivam/Amruth,W2,Prefect/DBT-like pipelines
+C,RL agents (PPO,SAC) baseline,Amruth,W3,Initial agent training
+C,Hierarchical RL and meta-controller,Amruth,W5,High-level allocator
+D,Order models & transaction cost simulation,Shivam/Harsha,W4,Orderbook and slippage models
+D,Paper-trading sandbox connectors,Harsha,W4,Sandbox Alpaca/IB/CCXT integration
+E,Portfolio optimizers integration (MVO,RP),Amruth,W5,Optimizer hooks and APIs
+F,Vectorized backtester & replay engine,Amruth/Clifford,W2,Fast-forward replay support
+F,Replay UI & controls,Clifford,W3,Episode selector and playback UI
+G,News/NLP pipeline & sentiment features,Amruth,W3,LLM pipeline and entity extraction
+G,News overlays in charts,Clifford,W4,Sentiment ribbons and event markers
+H,Per-trade rationales & decision provenance,Amruth/W,Amruth,W6,Explainability outputs and logs
+H,Explainability UI panels,Clifford,W6,UI for rationales and feature heatmaps
+I,Game UX,Kanika/Clifford,W5,Episode flow, leaderboards, coaching mode
+J,User profiles & risk forms,Harsha/Clifford,W2,API + UI for risk preferences
+K,Analytics visuals (equity curves, heatmaps),Clifford/ Kanika,W3,Charts and export features
+L,MLflow + experiment tracking,Amruth/Shivam,W1,Tracking pipeline and artifact storage
+L,Distributed training (Ray) setup,Amruth,W3,Parallel backtest infra
+M,Prometheus/Grafana observability,Shivam/Harsha,W5,Metrics and dashboards
+M,Backups,DR runbooks,Shivam,W6,Automated backups and restore tests
+N,Broker & data connectors implementation,Harsha/Shivam,W2,Adapters and webhook flows
+N,Frontend websocket & offline replay,Clifford,W2,IndexedDB + WebSocket client
+Compliance,Prepare compliance bundle for legal,Harsha,W9,Audit logs, snapshots, runbooks
+QA,CI & E2E tests,Neha,W1,GitHub Actions + smoke tests
+QA,Integration tests with backend,Neha/Shivam,W3,API integration tests
+QA,Model validation pipelines,Neha/Amruth,W5,Nightly validation and alerts
+QA,Game fairness & anti-cheat tests,Neha,W6,Reproducibility and leaderboard integrity
+QA,SonarQube & Peer Review,Neha,W1,Add SonarQube scanner to CI; enforce quality gate; lead peer code-review sessions

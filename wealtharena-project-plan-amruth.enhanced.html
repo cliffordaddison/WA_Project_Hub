@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WealthArena — Amruth (ML Engineer)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="plan-style.css">
+</head>
+<body>
+  <div class="hero-section">
+    <div class="container text-center">
+      <h1 class="display-4"><i class="fas fa-robot"></i> Amruth — ML Engineer</h1>
+      <p class="lead">Lead ML Engineer — RL agents, feature pipelines, model serving. Team on-site Tue–Fri.</p>
+    </div>
+  </div>
+
+  <div class="container mt-4">
+    <div class="plan-card">
+      <div class="card-header"><i class="fas fa-bolt"></i>Role Summary</div>
+      <div class="card-body">
+        <p>Design, train and serve reinforcement learning agents and prediction models. Provide explainability artifacts and integrate ML outputs with backend and frontend.</p>
+        <h5>Primary Responsibilities</h5>
+        <ul>
+          <li>RL agents (PPO, SAC), baseline prediction models</li>
+          <li>Feature pipelines and feature store</li>
+          <li>Model serving, monitoring and MLflow integration</li>
+          <li>Explainability and decision provenance</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 class="section-title mt-4">11-Week Plan (ML)</h2>
+    <div class="row">
+      <div class="col-lg-6">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-database"></i>Weeks 1–2: Foundation & Features</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Setup ML environment, MLflow, GPU infra</li>
+              <li>Wed: Design feature pipelines and schema with Shivam</li>
+              <li>Thu: Implement data validation, backfill samples</li>
+              <li>Fri: Define RL environment and reward signals</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="plan-card mt-3">
+          <div class="card-header"><i class="fas fa-robot"></i>Weeks 3–5: Models & RL</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Train baseline prediction models (LSTM/Transformer)</li>
+              <li>Wed: Implement initial RL agents and simulate episodes</li>
+              <li>Thu: Evaluate models and build model comparison dashboards</li>
+              <li>Fri: Create offline RL buffers & safety checks</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-server"></i>Weeks 6–8: Serving & Explainability</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Serve models via FastAPI and model cache strategies</li>
+              <li>Wed: Implement per-trade rationale generator and logs</li>
+              <li>Thu: Integrate explainability panels with frontend (Clifford)</li>
+              <li>Fri: Monitoring & alerts (Prometheus + MLflow hooks)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="plan-card mt-3">
+          <div class="card-header"><i class="fas fa-rocket"></i>Weeks 9–11: Optimization & Launch</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Model optimization, quantization and latency tuning</li>
+              <li>Wed: Final integration tests with Shivam & Harsha</li>
+              <li>Thu: Production readiness checklist and runbooks</li>
+              <li>Fri: Post-launch monitoring plan and roadmap</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-4">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-chart-line"></i>Progress & Metrics</div>
+          <div class="card-body">
+            <table class="table">
+              <thead><tr><th>Week</th><th>Focus</th><th>Deliverable</th></tr></thead>
+              <tbody>
+                <tr><td>W2</td><td>Feature pipelines</td><td>Feature snapshots</td></tr>
+                <tr><td>W5</td><td>RL baseline</td><td>Initial agent checkpoints</td></tr>
+                <tr><td>W8</td><td>Serving</td><td>API endpoints + docs</td></tr>
+                <tr><td>W11</td><td>Production</td><td>Monitoring + runbooks</td></tr>
+              </tbody></table>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-4">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-map"></i>Feature Coverage & Assigned Tasks</div>
+          <div class="card-body">
+            <p class="mb-2"><strong>Owner:</strong> Amruth (ML Engineer)</p>
+            <p class="mb-2"><strong>Assigned feature areas:</strong> B (signals), C (agents & RL), D (simulation for training), E (portfolio & risk modules for reward shaping), F (backtest & replay), G (NLP & fusion), H (explainability), L (training infra), M (ops for model monitoring)</p>
+            <ul>
+              <li>Signal Engineering (B): implement technical & fundamental features, volatility estimators and text-signal extraction for model inputs.</li>
+              <li>Agentic Trading & RL (C): build PPO/SAC agents, hierarchical controllers, offline pretraining buffers and safety constraints.</li>
+              <li>Simulation & Training (D/F): create simulators for order fill models, slippage, and vectorized backtests for offline RL.</li>
+              <li>Portfolio & Risk (E): integrate portfolio optimizers into agent reward shaping, risk metrics and hedging hooks for RL policies.</li>
+              <li>News & NLP (G): LLM & NLP pipeline for event extraction and sentiment features; link textual evidence to decisions.</li>
+              <li>Explainability & Audit (H): per-trade rationales, decision traces, model versioning metadata and MLflow logging for experiments.</li>
+              <li>Infrastructure (L/M): MLflow, distributed training (Ray), model serving (Bento/TorchServe) and drift monitoring via Prometheus/Grafana integrations.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-3">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-list"></i>Mapped Subtasks (feature_mapping.csv)</div>
+          <div class="card-body">
+            <ul>
+              <li>W1: Technical indicators (MA, RSI, MACD) — implement feature computations.</li>
+              <li>W1: MLflow + experiment tracking setup (with Shivam).</li>
+              <li>W2: Volatility estimators (realized, GARCH, EWMA) — feature engineering.</li>
+              <li>W2: Feature pipelines & snapshots (with Shivam).</li>
+              <li>W2: Vectorized backtester & replay engine (backend hooks).</li>
+              <li>W3: RL agents baseline training (PPO/SAC).</li>
+              <li>W3: News/NLP pipeline & sentiment features — LLM pipeline and entity extraction.</li>
+              <li>W5: Hierarchical RL / optimizer integration & portfolio hooks.</li>
+              <li>W6: Per-trade rationales & decision provenance — explainability outputs and logs.</li>
+              <li>W8: Serving & model inference endpoints support (with Shivam).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-3">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-calendar-week"></i>Week-by-week Detailed Checklist (Tue–Fri)</div>
+          <div class="card-body">
+            <ol>
+              <li><strong>W1</strong> — Environment & features
+                <ul>
+                  <li>Tue: Provision ML environment, install PyTorch, MLflow, and set up GPU access.</li>
+                  <li>Wed: Implement baseline feature calculators (MA, RSI, MACD) with unit tests.</li>
+                  <li>Thu: Define feature schema and storage contract with Shivam.</li>
+                  <li>Fri: Create MLflow project template and demo run.</li>
+                </ul>
+              </li>
+
+              <li><strong>W2</strong> — Feature engineering & backfill
+                <ul>
+                  <li>Tue: Implement volatility estimators (realized vol, EWMA).</li>
+                  <li>Wed: Build feature pipeline jobs (Prefect task stubs) and snapshot examples.</li>
+                  <li>Thu: Run backfill on a small historical slice and validate outputs.</li>
+                  <li>Fri: Publish feature snapshots to shared storage for downstream use.</li>
+                </ul>
+              </li>
+
+              <li><strong>W3</strong> — Models & NLP
+                <ul>
+                  <li>Tue: Train baseline prediction model (LSTM/Transformer) on feature snapshots.</li>
+                  <li>Wed: Implement initial RL environment and training loop (PPO default).</li>
+                  <li>Thu: Implement simple NLP pipeline for sentiment extraction and entity linking.</li>
+                  <li>Fri: Evaluate models and log metrics in MLflow.</li>
+                </ul>
+              </li>
+
+              <li><strong>W4</strong> — Offline RL & simulation
+                <ul>
+                  <li>Tue: Build offline replay buffers and data loaders for RL agents.</li>
+                  <li>Wed: Integrate order/simulation models (slippage, fills) in training loop.</li>
+                  <li>Thu: Run short offline RL experiments and collect checkpoints.</li>
+                  <li>Fri: Start documentation for explainability outputs required by frontend.</li>
+                </ul>
+              </li>
+
+              <li><strong>W5</strong> — Hierarchical RL & portfolio hooks
+                <ul>
+                  <li>Tue: Implement high-level allocator module and interface with portfolio optimizer.</li>
+                  <li>Wed: Add reward shaping to penalize drawdown/turnover.</li>
+                  <li>Thu: Test ensemble strategies and create lightweight distilled policies.</li>
+                  <li>Fri: Share model artifacts and inference specs with Shivam for serving.</li>
+                </ul>
+              </li>
+
+              <li><strong>W6</strong> — Explainability & provenance
+                <ul>
+                  <li>Tue: Implement per-trade rationale generator and logging of decision inputs.</li>
+                  <li>Wed: Add provenance metadata (model version, data snapshot ID, hyperparams).</li>
+                  <li>Thu: Expose explainability outputs via model API stubs for frontend consumption.</li>
+                  <li>Fri: Validate explainability traces with Neha and document known limitations.</li>
+                </ul>
+              </li>
+
+              <li><strong>W7–W8</strong> — Serving & optimizations
+                <ul>
+                  <li>Prepare model serving endpoints, batching, caching, and integration tests with Shivam/Harsha.</li>
+                </ul>
+              </li>
+
+              <li><strong>W9–W11</strong> — Hardening & monitoring
+                <ul>
+                  <li>Production readiness: quantization, latency targets, monitoring hooks, and runbooks for incidents.</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

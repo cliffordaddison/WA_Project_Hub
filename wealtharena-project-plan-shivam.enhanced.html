@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WealthArena — Shivam (Backend & Database)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="plan-style.css">
+</head>
+<body>
+  <div class="hero-section">
+    <div class="container text-center">
+      <h1 class="display-4"><i class="fas fa-database"></i> Shivam — Backend & Database</h1>
+      <p class="lead">Lead Database & Systems — responsible for ingestion, schema design, and performant APIs. Team on-site Tue–Fri.</p>
+    </div>
+  </div>
+
+  <div class="container mt-4">
+    <div class="plan-card">
+      <div class="card-header"><i class="fas fa-tools"></i>Role Summary</div>
+      <div class="card-body">
+        <p>Design and implement robust ingestion pipelines, TimescaleDB/Postgres schemas, API endpoints and data access patterns for ML and frontend needs. Ensure scalability and observability.</p>
+        <h5>Primary Responsibilities</h5>
+        <ul>
+          <li>TimescaleDB & Postgres schema design</li>
+          <li>Kafka ingestion pipelines and retention policies</li>
+          <li>API endpoints for historical and real-time data</li>
+          <li>Performance tuning and DB migrations</li>
+          <li>DevOps for DB backups, monitoring, and scaling</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 class="section-title mt-4">11-Week Plan (Backend & DB)</h2>
+    <div class="row">
+      <div class="col-lg-6">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-network-wired"></i>Weeks 1–2: Ingestion & Schema</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Design canonical time-series schema in TimescaleDB</li>
+              <li>Wed: Implement initial ingestion from free data sources</li>
+              <li>Thu: Kafka topics, retention, and partitioning plan</li>
+              <li>Fri: Create DB migrations + CI checks</li>
+              <li>Deliverables: Schema, ingestion demo, migrations</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="plan-card mt-3">
+          <div class="card-header"><i class="fas fa-cogs"></i>Weeks 3–4: API & Backfill</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: FastAPI scaffold for historical queries</li>
+              <li>Wed: Implement aggregation endpoints and retention jobs</li>
+              <li>Thu: Backfill historical ticks / minute data pipelines</li>
+              <li>Fri: Publish API docs and Swagger</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="plan-card mt-3">
+          <div class="card-header"><i class="fas fa-shield-alt"></i>Weeks 5–6: Reliability & Observability</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Add Prometheus metrics and Grafana dashboards</li>
+              <li>Wed: Implement automated backups and restore tests</li>
+              <li>Thu: Optimize indexes and partitioning strategies</li>
+              <li>Fri: Load testing with realistic data workloads</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-play-circle"></i>Weeks 7–8: ML Data & Model Serving</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Build ML feature store view and snapshots</li>
+              <li>Wed: Implement caching layer for low-latency queries (Redis)</li>
+              <li>Thu: Model inference endpoints and batching strategies</li>
+              <li>Fri: Integrate with MLflow artifacts and model registry</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="plan-card mt-3">
+          <div class="card-header"><i class="fas fa-rocket"></i>Weeks 9–11: Production Hardening & Handoffs</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Harden APIs with auth and rate-limits</li>
+              <li>Wed: DR runbook and disaster recovery test</li>
+              <li>Thu: Final integration tests with frontend & ML</li>
+              <li>Fri: Operationalize dashboards and runbooks</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-12 mt-4">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-tasks"></i>Progress & Handoffs</div>
+          <div class="card-body">
+            <table class="table">
+              <thead><tr><th>Week</th><th>Focus</th><th>Deliverable</th><th>Owner</th></tr></thead>
+              <tbody>
+                <tr><td>W1</td><td>Schema</td><td>Timescale schema + demo</td><td>Shivam</td></tr>
+                <tr><td>W4</td><td>API</td><td>Historical API endpoints</td><td>Shivam</td></tr>
+                <tr><td>W8</td><td>Feature store</td><td>Feature snapshots</td><td>Shivam</td></tr>
+                <tr><td>W11</td><td>DR</td><td>Runbooks + dashboards</td><td>Shivam</td></tr>
+              </tbody>
+            </table>
+            <p class="small text-muted">Note: Neha & Shivam are focused on systems and DB work; ML tasks will be owned by AI team members.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-4">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-map"></i>Feature Coverage & Assigned Tasks</div>
+          <div class="card-body">
+            <p class="mb-2"><strong>Owner:</strong> Shivam (Backend & DB)</p>
+            <p class="mb-2"><strong>Assigned feature areas:</strong> A (ingestion), B (signal pipelines), D (simulation & order models), L (experiment infra), M (ops & monitoring), N (connectors)</p>
+            <ul>
+              <li>Market Data & Ingestion (A): canonical time-series store, downsampling, historical tick retention and schema checks (Great Expectations hooks).</li>
+              <li>Signal Pipelines & Feature Store (B): DBT/Prefect-like pipelines, feature snapshots, and support for distributed backfills.</li>
+              <li>Execution Simulation & Latency (D): orderbook simulator hooks, transaction-cost models, and sandbox connectors for paper-trading.</li>
+              <li>Experiment Infrastructure (L): MLflow integration, model artifact storage, and feature snapshot exports for offline RL buffers.</li>
+              <li>Ops & Monitoring (M): Prometheus metrics, Grafana dashboards, backups, and runbooks for DR and retention policies.</li>
+              <li>Integrations (N): implement connectors to data sources and broker APIs and provide reliable API endpoints for frontend and ML services.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-3">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-list"></i>Mapped Subtasks (feature_mapping.csv)</div>
+          <div class="card-body">
+            <ul>
+              <li>W1: Timeseries ingestion schema and demo — TimescaleDB canonical schema + demo.</li>
+              <li>W2: Feature pipelines & snapshots (with Amruth) — Prefect/DBT-like pipelines.</li>
+              <li>W2: Broker & data connectors implementation (with Harsha) — adapters and webhook flows.</li>
+              <li>W4: Order models & transaction cost simulation (with Harsha) — orderbook/slippage models.</li>
+              <li>W5: Prometheus/Grafana observability — metrics and dashboards.</li>
+              <li>W6: Backups & DR runbooks — automated backups and restore tests.</li>
+              <li>W8: ML data & model serving support — feature store views and caching strategies.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-3">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-calendar-week"></i>Week-by-week Detailed Checklist (Tue–Fri)</div>
+          <div class="card-body">
+            <ol>
+              <li><strong>W1</strong> — Schema & Ingestion
+                <ul>
+                  <li>Tue: Design TimescaleDB schema and table partitioning strategy.</li>
+                  <li>Wed: Implement initial ingestion from free data sources and validate.</li>
+                  <li>Thu: Create DB migrations and CI checks.</li>
+                  <li>Fri: Demo schema and ingestion to the team.</li>
+                </ul>
+              </li>
+
+              <li><strong>W2</strong> — Pipelines & connectors
+                <ul>
+                  <li>Tue: Implement feature pipeline skeleton (Prefect/DBT tasks).</li>
+                  <li>Wed: Implement broker/data connectors with sample adapters (Harsha collaboration).</li>
+                  <li>Thu: Set up retention and partitioning policies.</li>
+                  <li>Fri: Run basic backfill for a small historical window.</li>
+                </ul>
+              </li>
+
+              <li><strong>W3</strong> — API & backfill
+                <ul>
+                  <li>Tue: Scaffold FastAPI endpoints for historical queries.</li>
+                  <li>Wed: Implement aggregation endpoints for frontend consumption.</li>
+                  <li>Thu: Finish backfill jobs for minute data samples.</li>
+                  <li>Fri: Publish API docs and Swagger for team review.</li>
+                </ul>
+              </li>
+
+              <li><strong>W4</strong> — Simulation
+                <ul>
+                  <li>Tue: Implement basic order model and slippage simulation.</li>
+                  <li>Wed: Integrate simulation hooks for backtester.</li>
+                  <li>Thu: Create paper-trading sandbox endpoints for Harsha/Amruth.</li>
+                  <li>Fri: Run integration demo with sample fills.</li>
+                </ul>
+              </li>
+
+              <li><strong>W5</strong> — Observability & feature store
+                <ul>
+                  <li>Tue: Instrument Prometheus metrics and sample Grafana dashboards.</li>
+                  <li>Wed: Expose feature snapshots and views for Amruth.</li>
+                  <li>Thu: Optimize indexes and partitioning strategies.</li>
+                  <li>Fri: Run load tests and collect benchmarks.</li>
+                </ul>
+              </li>
+
+              <li><strong>W6</strong> — Backups & DR
+                <ul>
+                  <li>Tue: Implement backup scripts and automated snapshot jobs.</li>
+                  <li>Wed: Test restore process in staging.</li>
+                  <li>Thu: Finalize DR runbooks and escalation path.</li>
+                  <li>Fri: Handoff runbook to Harsha and Ops team.</li>
+                </ul>
+              </li>
+
+              <li><strong>W7–W8</strong> — Feature store & serving
+                <ul>
+                  <li>Build and validate feature-store views and low-latency caching (Redis).</li>
+                </ul>
+              </li>
+
+              <li><strong>W9–W11</strong> — Hardening & support
+                <ul>
+                  <li>Finalize production hardening, access controls, monitoring and runbooks.</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

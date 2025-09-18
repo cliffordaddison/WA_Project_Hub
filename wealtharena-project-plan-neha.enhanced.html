@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WealthArena — Neha (QA & Testing)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="plan-style.css">
+</head>
+<body>
+  <div class="hero-section">
+    <div class="container text-center">
+      <h1 class="display-4"><i class="fas fa-check-circle me-2"></i> Neha — QA & Validation</h1>
+      <p class="lead">Quality engineer — test frameworks, automation, model validation. On-site Tue–Fri.</p>
+    </div>
+  </div>
+
+  <div class="container mt-4">
+    <div class="plan-card">
+      <div class="card-header"><i class="fas fa-clipboard-check"></i>Role Summary</div>
+      <div class="card-body">
+        <p>Design and run QA for frontend, backend and ML components. Focus on reliability, reproducibility, and fair-play testing for the game.</p>
+        <h5>Primary Responsibilities</h5>
+        <ul>
+          <li>End-to-end test suites and CI integration</li>
+          <li>ML model validation pipelines and metrics</li>
+          <li>Game fairness tests and anti-cheat verification</li>
+          <li>Performance and load testing</li>
+          <li>Regression automation and release gating</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 class="section-title mt-4">11-Week Plan (QA & Testing)</h2>
+    <div class="row">
+      <div class="col-lg-6">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-code-branch"></i>Weeks 1–3: Test Foundations</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Define QA strategy and test matrix</li>
+              <li>Wed: CI test runners and smoke tests (GitHub Actions)</li>
+              <li>Thu: Integration tests for APIs (Shivam/Harsha)
+              <li>Fri: Model validation spec with Amruth</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="plan-card mt-3">
+          <div class="card-header"><i class="fas fa-bug"></i>Weeks 4–6: Automation & Load</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Implement E2E tests for frontend flows (Clifford)</li>
+              <li>Wed: Load testing for ingestion and API endpoints</li>
+              <li>Thu: Model regression tests and performance baselines</li>
+              <li>Fri: Game scenario simulation and fairness tests</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-chart-line"></i>Weeks 7–9: Continuous Validation</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Automated nightly model validation and alerts</li>
+              <li>Wed: Integration test regression with feature gates</li>
+              <li>Thu: Security and abuse testing for game mode</li>
+              <li>Fri: Release gating and pre-launch validation</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="plan-card mt-3">
+          <div class="card-header"><i class="fas fa-rocket"></i>Weeks 10–11: Launch & Post-Launch QA</div>
+          <div class="card-body">
+            <ul>
+              <li>Tue: Final QA run for production release candidate</li>
+              <li>Wed: Monitor post-launch issues and rollback readiness</li>
+              <li>Thu: Gather telemetry for game fairness and adjust rules</li>
+              <li>Fri: Document QA signoff and retrospectives</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-4">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-tasks"></i>Test Matrix Snapshot</div>
+          <div class="card-body">
+            <table class="table">
+              <thead><tr><th>Area</th><th>Automated</th><th>Owner</th></tr></thead>
+              <tbody>
+                <tr><td>API Integration</td><td>Yes</td><td>Neha/Shivam</td></tr>
+                <tr><td>Frontend E2E</td><td>Yes</td><td>Neha/Clifford</td></tr>
+                <tr><td>Model Validation</td><td>Yes</td><td>Neha/Amruth</td></tr>
+                <tr><td>Game Fairness</td><td>Partial</td><td>Neha/Kanika</td></tr>
+              </tbody></table>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-4">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-map"></i>Feature Coverage & Assigned Tasks</div>
+          <div class="card-body">
+            <p class="mb-2"><strong>Owner:</strong> Neha (QA & Validation)</p>
+            <p class="mb-2"><strong>Assigned feature areas:</strong> D (simulation validation), F (backtest verification), H (explainability validation), I (game fairness), M (ops & monitoring), L (experiment tracking validation)</p>
+            <ul>
+              <li>Simulation & Execution Validation (D): validate order models, slippage, and latency behavior in the replay engine.</li>
+              <li>Backtest & Reproducibility (F): verify walk-forward testing, bootstrap scenarios, and ensure reproducible experiment snapshots.</li>
+              <li>Explainability & Audit (H): check per-trade rationale correctness, provenance integrity and audit log completeness.</li>
+              <li>Game Fairness & Anti-Cheat (I): build tests for leaderboard integrity, seeded episodes reproducibility and anti-abuse checks.</li>
+              <li>Monitoring & Ops Validation (M/L): ensure MLflow artifacts and Prometheus metrics are registered and that alerts trigger on drift or failures.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-3">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-list"></i>Mapped Subtasks (feature_mapping.csv)</div>
+          <div class="card-body">
+            <ul>
+              <li>W1: CI & E2E tests — GitHub Actions + smoke tests.</li>
+              <li>W1: SonarQube & Peer-code review — configure SonarQube scanner in CI; run initial peer review session and enforce quality gate (Owner: Neha).</li>
+              <li>W3: Integration tests with backend — API integration tests with Shivam.</li>
+              <li>W5: Model validation pipelines — nightly validation and alerts with Amruth.</li>
+              <li>W6: Game fairness & anti-cheat tests — reproducibility and leaderboard integrity tests.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-3">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-calendar-week"></i>Week-by-week Detailed Checklist (Tue–Fri)</div>
+          <div class="card-body">
+            <ol>
+              <li><strong>W1</strong> — CI & test setup
+                <ul>
+                  <li>Tue: Configure GitHub Actions skeleton for CI and smoke-tests.</li>
+                  <li>Wed: Configure SonarQube scanner in CI and set quality gate; schedule peer code-review session.</li>
+                  <li>Thu: Add basic E2E flow skeleton using Playwright or Cypress.</li>
+                  <li>Fri: Document test run instructions for the team.</li>
+                </ul>
+              </li>
+
+              <li><strong>W3</strong> — Integration tests
+                <ul>
+                  <li>Tue: Write API integration tests for historical queries (with Shivam).</li>
+                  <li>Wed: Add schema validation checks for ingested data.</li>
+                  <li>Thu: Run integration tests against staging endpoints.</li>
+                  <li>Fri: Triage failures and report to owners.</li>
+                </ul>
+              </li>
+
+              <li><strong>W5</strong> — Model validation
+                <ul>
+                  <li>Tue: Define model validation metrics and thresholds with Amruth.</li>
+                  <li>Wed: Implement nightly validation job skeleton and alerts.</li>
+                  <li>Thu: Automate capture of model snapshots and evaluation artifacts.</li>
+                  <li>Fri: Review validation reports and document anomalies.</li>
+                </ul>
+              </li>
+
+              <li><strong>W6</strong> — Game fairness
+                <ul>
+                  <li>Tue: Create reproducible seeded episode tests for fairness.</li>
+                  <li>Wed: Implement anti-cheat checks and leaderboard integrity tests.</li>
+                  <li>Thu: Run fairness suite against sample episodes.</li>
+                  <li>Fri: Prepare report for stakeholders.</li>
+                </ul>
+              </li>
+
+              <li><strong>W7–W11</strong> — Continuous validation & launch
+                <ul>
+                  <li>Support nightly model validation, CI runs, and pre-launch QA gates; collaborate with owners to resolve issues.</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 mt-3">
+        <div class="plan-card">
+          <div class="card-header"><i class="fas fa-user-check"></i> Peer Review — Weekly Checklist</div>
+          <div class="card-body">
+            <p class="mb-2"><strong>Owner:</strong> Neha — coordinate weekly peer reviews and enforce SonarQube quality gate.</p>
+            <ul>
+              <li><strong>Cadence:</strong> Weekly peer-review session (recommended: Wed) — recurring. Ensure reviews completed within 48 hours of PR open.</li>
+              <li><strong>PR Size Limit:</strong> Prefer PRs &lt; 400 LOC; break large changes into smaller focused PRs.</li>
+              <li><strong>Review Checklist:</strong>
+                <ul>
+                  <li>CI & tests pass (unit + smoke)</li>
+                  <li>SonarQube quality gate passed (no new critical/blocker issues)</li>
+                  <li>Code readability and comments; obvious bugs caught</li>
+                  <li>No secrets, hard-coded credentials, or leaked tokens</li>
+                  <li>Performance considerations & complexity checks (algorithmic hotspots)</li>
+                  <li>Documentation updated (README/API contract changes)</li>
+                  <li>Acceptance criteria met and test plan attached</li>
+                </ul>
+              </li>
+              <li><strong>Common Bug Patterns to Watch:</strong> race conditions around async calls, missing error handling, unclosed DB/conns, unchecked promise rejections, inadequate input validation, and timezone/date handling bugs.</li>
+              <li><strong>Review Rules:</strong> At least 2 reviewers for production-impacting PRs; require approval from affected area owner (e.g., Shivam for DB changes, Amruth for model code).</li>
+              <li><strong>Artifacts:</strong> Add a short review summary in PR (what changed, impact, test steps) and tag reviewers; Neha will keep a weekly log of outstanding action items.</li>
+              <li><strong>Enforcement:</strong> Configure CI to fail merge on SonarQube gate or unresolved critical issues; use branch protection rules to require passing checks.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

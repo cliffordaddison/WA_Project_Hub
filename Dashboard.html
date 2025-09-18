@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WealthArena Team Dashboard - Enhanced</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- add shared stylesheet for consistent styling -->
+    <link rel="stylesheet" href="plan-style.css">
+    <style>
+        /* Dark theme overrides to match plan-style.css and improve contrast */
+        :root {
+            --primary-color: #0f3460;
+            --accent-color: #ff6b6b;
+            --bg-color: #0f1724;
+            --card-color: #0b1220;
+            --muted: rgba(255,255,255,0.75);
+            --muted-2: rgba(255,255,255,0.6);
+            --glass: rgba(255,255,255,0.03);
+            --shadow: rgba(2,6,23,0.6);
+        }
+
+        html, body {
+            background: linear-gradient(180deg, #071024 0%, var(--bg-color) 100%);
+            color: var(--muted-2);
+            font-family: 'Poppins', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-color), #071a2b);
+            color: #ffffff;
+            padding: 3.5rem 0;
+            text-align: center;
+            border-bottom: 1px solid rgba(255,255,255,0.03);
+        }
+
+        .hero-section .lead { color: rgba(255,255,255,0.85); }
+        .section-title { color: #ffffff; }
+
+        /* Team cards */
+        .team-card {
+            background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+            border: 1px solid rgba(255,255,255,0.04);
+            border-radius: 14px;
+            box-shadow: 0 12px 30px var(--shadow);
+            transition: transform 0.28s ease, box-shadow 0.28s ease;
+            overflow: hidden;
+        }
+
+        .team-card:hover { transform: translateY(-8px); box-shadow: 0 22px 48px rgba(0,0,0,0.6); }
+
+        .team-card .card-body { padding: 1.6rem; }
+        .team-card .card-title { color: #e6f0ff; font-weight: 700; }
+        .team-card .card-text { color: #cfe8ff; margin-top: 0.6rem; }
+
+        /* Accent top border to help cards stand out */
+        .card-backend { border-top: 4px solid #36a2eb; }
+        .card-ml { border-top: 4px solid #ffcd56; }
+        .card-frontend { border-top: 4px solid #ff6384; }
+        .card-design { border-top: 4px solid #4bc0c0; }
+        .card-qa { border-top: 4px solid #9966ff; }
+        .card-devops { border-top: 4px solid #c9cbcf; }
+
+        .role-badge {
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 0.35rem 0.8rem;
+            border-radius: 999px;
+            display: inline-block;
+            color: #fff;
+            opacity: 0.98;
+        }
+
+        /* Buttons: make them visible on dark background */
+        .btn-outline-primary {
+            color: #fff;
+            background: transparent;
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .btn-outline-primary:hover {
+            background: var(--primary-color);
+            color: #fff;
+            border-color: var(--primary-color);
+        }
+
+        /* Gantt container */
+        #ganttChartContainer .card {
+            background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+            border: 1px solid rgba(255,255,255,0.04);
+            box-shadow: 0 12px 30px var(--shadow);
+        }
+
+        /* Enhanced links cards: stronger contrast */
+        .enhanced-links .card {
+            background: linear-gradient(135deg, rgba(15,52,96,0.22), rgba(2,6,23,0.25));
+            color: #fff;
+            border: 1px solid rgba(255,255,255,0.04);
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+        }
+
+        .enhanced-links .card .card-body { padding: 1.4rem; }
+        .enhanced-links .card-title { color: #fff; }
+
+        .enhanced-links .btn {
+            background: transparent;
+            color: #fff;
+            border: 1px solid rgba(255,255,255,0.12);
+        }
+
+        .enhanced-links .btn:hover {
+            background: #fff;
+            color: var(--primary-color);
+            border-color: #fff;
+        }
+
+        footer { color: rgba(255,255,255,0.5); }
+
+        @media (max-width: 767px) { .hero-section { padding: 2rem; } }
+
+        /* Enhanced overrides for visibility and brighter borders */
+        .enhanced-links .card {
+            border: 1px solid rgba(255,255,255,0.14) !important;
+            background: linear-gradient(135deg, rgba(15,52,96,0.28), rgba(2,6,23,0.28));
+            box-shadow: 0 14px 36px rgba(0,0,0,0.55);
+        }
+        .enhanced-links .card .card-body { padding: 1.6rem; }
+        .enhanced-links .card-title { color: #ffffff; font-weight:700; }
+        .enhanced-links p.text-muted.small { color: rgba(255,255,255,0.78) !important; }
+        .enhanced-links .btn { border-color: rgba(255,255,255,0.18); }
+
+        /* Make plan-card and team-card borders brighter and add top accent glow */
+        .plan-card, .team-card {
+            border: 1px solid rgba(255,255,255,0.08) !important;
+            box-shadow: 0 14px 36px rgba(2,6,23,0.6) !important;
+        }
+        .plan-card { border-radius: 14px; }
+
+        /* Brighter top border accent and faint glow */
+        .card-backend { box-shadow: 0 8px 24px rgba(54,162,235,0.06), 0 14px 36px rgba(2,6,23,0.45); }
+        .card-ml { box-shadow: 0 8px 24px rgba(255,205,86,0.06), 0 14px 36px rgba(2,6,23,0.45); }
+        .card-frontend { box-shadow: 0 8px 24px rgba(255,99,132,0.06), 0 14px 36px rgba(2,6,23,0.45); }
+        .card-design { box-shadow: 0 8px 24px rgba(75,192,192,0.06), 0 14px 36px rgba(2,6,23,0.45); }
+        .card-qa { box-shadow: 0 8px 24px rgba(153,102,255,0.06), 0 14px 36px rgba(2,6,23,0.45); }
+        .card-devops { box-shadow: 0 8px 24px rgba(201,203,207,0.04), 0 14px 36px rgba(2,6,23,0.45); }
+
+        /* Slightly larger role badges for readability */
+        .enhanced-links .role-badge, .team-card .role-badge { font-size:0.82rem; padding:0.4rem 0.9rem; }
+
+        /* Ensure footer text is readable */
+        footer p { color: rgba(255,255,255,0.6); }
+    </style>
+</head>
+<body>
+    <div class="hero-section">
+        <div class="container">
+            <h1 class="display-4">
+                <i class="fas fa-project-diagram me-3"></i>WealthArena Project Hub
+            </h1>
+            <p class="lead">Unified Team Dashboard & Project Timeline</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <!-- Team Member Cards -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card team-card card-backend">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-cogs me-2"></i>Backend Development</h5>
+                        <span class="role-badge" style="background-color: #36a2eb;">Data Engineering</span>
+                        <span class="role-badge" style="background-color: #36a2eb;">API Development</span>
+                        <p class="card-text mt-3">Core platform architecture and data pipelines.</p>
+                        <a href="wealtharena-project-plan-shivam.enhanced.html" class="btn btn-outline-primary mt-2">Open Shivam</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6">
+                <div class="card team-card card-ml">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-brain me-2"></i>ML / AI</h5>
+                        <span class="role-badge" style="background-color: #ffcd56;">ML Models</span>
+                        <span class="role-badge" style="background-color: #ffcd56;">RL Agents</span>
+                        <p class="card-text mt-3">Developing trading algorithms and ML infrastructure.</p>
+                        <a href="wealtharena-project-plan-amruth.enhanced.html" class="btn btn-outline-primary mt-2">Open Amruth</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card team-card card-frontend">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-desktop me-2"></i>Frontend / Integration</h5>
+                        <span class="role-badge" style="background-color: #ff6384;">UI/UX</span>
+                        <span class="role-badge" style="background-color: #ff6384;">Game</span>
+                        <p class="card-text mt-3">Frontend, PWA and game UI.</p>
+                        <a href="wealtharena-project-plan-clifford.enhanced.html" class="btn btn-outline-primary mt-2">Open Clifford</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card team-card card-design">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-palette me-2"></i>Design</h5>
+                        <span class="role-badge" style="background-color: #4bc0c0;">UX</span>
+                        <p class="card-text mt-3">Design systems and game UX.</p>
+                        <a href="wealtharena-project-plan-kanika.enhanced.html" class="btn btn-outline-primary mt-2">Open Kanika</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card team-card card-qa">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-check-circle me-2"></i>QA / Testing</h5>
+                        <span class="role-badge" style="background-color: #9966ff;">QA</span>
+                        <p class="card-text mt-3">Quality assurance and automation.</p>
+                        <a href="wealtharena-project-plan-neha.enhanced.html" class="btn btn-outline-primary mt-2">Open Neha</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card team-card card-devops">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-server me-2"></i>Integration / DevOps</h5>
+                        <span class="role-badge" style="background-color: #c9cbcf;">Integration</span>
+                        <p class="card-text mt-3">System integration and CI/CD.</p>
+                        <a href="wealtharena-project-plan-harsha.enhanced.html" class="btn btn-outline-primary mt-2">Open Harsha</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gantt Chart Section -->
+        <div class="row mt-4">
+            <div class="col-12 text-center" id="ganttChartContainer">
+                <h2 class="section-title">Project Timeline</h2>
+                <div class="card">
+                    <div class="card-body">
+                        <div style="height: 300px;">
+                            <canvas id="timeline"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Enhanced Team Plans Section -->
+        <div class="container enhanced-links">
+            <h2 class="section-title">Team Plans (Enhanced)</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card team-card plan-card">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Clifford</h5>
+                            <p class="text-muted small">Frontend & Game UI</p>
+                            <a href="wealtharena-project-plan-clifford.enhanced.html" class="btn btn-outline-light">Open Clifford</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card team-card plan-card">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Shivam</h5>
+                            <p class="text-muted small">Backend & Database</p>
+                            <a href="wealtharena-project-plan-shivam.enhanced.html" class="btn btn-outline-light">Open Shivam</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card team-card plan-card">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Kanika</h5>
+                            <p class="text-muted small">UX / UI Designer</p>
+                            <a href="wealtharena-project-plan-kanika.enhanced.html" class="btn btn-outline-light">Open Kanika</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mt-3">
+                    <div class="card team-card plan-card">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Amruth</h5>
+                            <p class="text-muted small">ML Engineer</p>
+                            <a href="wealtharena-project-plan-amruth.enhanced.html" class="btn btn-outline-light">Open Amruth</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mt-3">
+                    <div class="card team-card plan-card">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Neha</h5>
+                            <p class="text-muted small">QA & Validation</p>
+                            <a href="wealtharena-project-plan-neha.enhanced.html" class="btn btn-outline-light">Open Neha</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mt-3">
+                    <div class="card team-card plan-card">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Harsha</h5>
+                            <p class="text-muted small">Full-stack / Integration</p>
+                            <a href="wealtharena-project-plan-harsha.enhanced.html" class="btn btn-outline-light">Open Harsha</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-4 mt-5">
+        <p>&copy; 2025 WealthArena. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.3.0/dist/chart.umd.min.js"></script>
+    <script>
+        const ctx = document.getElementById('timeline').getContext('2d');
+        const weeks = Array.from({length: 12}, (_, i) => 'W' + (i + 1));
+        
+        // Datasets derived from feature_mapping.csv (per-feature occupancy by week)
+        const datasets = [
+            { label: 'A: Market Data & Ingestion', data: [1,1,0,0,0,0,0,0,0,0,0,0], backgroundColor: 'rgba(54,162,235,0.85)' },
+            { label: 'B: Signal Engineering',      data: [1,1,0,0,0,0,0,0,0,0,0,0], backgroundColor: 'rgba(75,192,192,0.85)' },
+            { label: 'C: Agentic Trading (RL)',   data: [0,0,1,0,1,0,0,0,0,0,0,0], backgroundColor: 'rgba(255,205,86,0.85)' },
+            { label: 'D: Execution & Simulation', data: [0,0,0,1,0,0,0,0,0,0,0,0], backgroundColor: 'rgba(255,99,132,0.85)' },
+            { label: 'E: Portfolio & Risk',       data: [0,0,0,0,1,0,0,0,0,0,0,0], backgroundColor: 'rgba(153,102,255,0.85)' },
+            { label: 'F: Backtest & Replay',      data: [0,1,1,0,0,0,0,0,0,0,0,0], backgroundColor: 'rgba(201,203,207,0.85)' },
+            { label: 'G: News & NLP',             data: [0,0,1,1,0,0,0,0,0,0,0,0], backgroundColor: 'rgba(54,162,235,0.6)' },
+            { label: 'H: Explainability & Audit', data: [0,0,0,0,0,1,0,0,0,0,0,0], backgroundColor: 'rgba(255,159,64,0.85)' },
+            { label: 'I: Game & Education',       data: [0,0,0,0,1,0,0,0,0,0,0,0], backgroundColor: 'rgba(99,102,255,0.85)' },
+            { label: 'J: Profiles & Personalization', data: [0,1,0,0,0,0,0,0,0,0,0,0], backgroundColor: 'rgba(75,192,192,0.6)' },
+            { label: 'K: Analytics & Reporting',  data: [0,0,1,0,0,0,0,0,0,0,0,0], backgroundColor: 'rgba(153,102,255,0.6)' },
+            { label: 'L: Experimentation Infra',  data: [1,0,1,0,0,0,0,0,0,0,0,0], backgroundColor: 'rgba(255,205,86,0.6)' },
+            { label: 'M: Ops & Monitoring',       data: [0,0,0,0,1,1,0,0,0,0,0,0], backgroundColor: 'rgba(54,162,235,0.4)' },
+            { label: 'N: Integrations & Connectors', data: [0,1,0,0,0,0,0,0,0,0,0,0], backgroundColor: 'rgba(201,203,207,0.6)' },
+            { label: 'QA: Quality Assurance',     data: [1,0,1,0,1,1,0,0,0,0,0,0], backgroundColor: 'rgba(153,102,255,0.95)' },
+            { label: 'Compliance',                data: [0,0,0,0,0,0,0,0,1,0,0,0], backgroundColor: 'rgba(255,99,132,0.95)' }
+        ];
+
+        const chart = new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: weeks,
+                datasets: datasets.map(ds => ({
+                    label: ds.label,
+                    data: ds.data.map(d => d > 0 ? 1 : null), // Use null for gaps
+                    backgroundColor: ds.backgroundColor,
+                    borderColor: ds.backgroundColor.replace(/0?\.?\d+\)?$/, '1'),
+                    borderWidth: 1,
+                    barPercentage: 0.5,
+                    categoryPercentage: 0.8
+                }))
+            },
+            options: {
+                indexAxis: 'y',
+                plugins: {
+                    legend: { position: 'bottom', labels: { usePointStyle: true, boxWidth: 8 } },
+                    tooltip: {
+                        enabled: false // Simplified view, tooltips not very useful here
+                    }
+                },
+                scales: {
+                    x: { 
+                        stacked: true, 
+                        grid: { display: false },
+                        ticks: {
+                            callback: function(value, index, values) {
+                                return weeks[index];
+                            }
+                        }
+                    },
+                    y: { 
+                        stacked: true,
+                        grid: {
+                            drawOnChartArea: false
+                        }
+                    }
+                },
+                responsive: true,
+                maintainAspectRatio: false
+            }
+        });
+    </script>
+</body>
+</html>

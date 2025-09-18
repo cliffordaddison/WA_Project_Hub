@@ -1,0 +1,19 @@
+# Ignore old plan HTML and htm files
+wealtharena-project-plan-*.htm
+wealtharena-project-plan-*.html
+
+# But do not ignore enhanced files
+!*.enhanced.html
+
+# Keep Dashboard, styles and CSV
+!Dashboard.html
+!plan-style.css
+!feature_mapping.csv
+
+# Typical ignores
+node_modules/
+.env
+*.log
+.DS_Store
+.vscode/
+.idea/
